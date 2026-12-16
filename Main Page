@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ismael Davila | Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#">ID.</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <header>
+        <p>MECHANICAL ENGINEERING PORTFOLIO</p>
+        <h1>Ismael Davila</h1>
+        <h2>Mechanical Engineering | UTEP</h2>
+        <p>Incoming Equipment Engineer at Texas Instruments</p>
+        <a href="#projects">Explore My Work</a>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Mechanical Engineering senior at UTEP
+            with a 3.94 GPA, graduating in May 2027.
+            Interested in mechanical design, robotics,
+            automation, and manufacturing.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>Engineering Projects</h2>
+        <p>Project showcase coming soon.</p>
+    </section>
+
+    <section id="experience">
+        <h2>Professional Experience</h2>
+        <p>Internships, build team, and engineering experience.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Connect with me on LinkedIn.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Ismael Davila</p>
+    </footer>
+
+</body>
+</html>
